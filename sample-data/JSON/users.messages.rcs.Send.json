@@ -65,5 +65,8 @@
   },
   "canvas_entry_id" : {
     "string" : "canvas_entry_id"
+  },
+  "rcs_content_type" : {
+    "string" : "carousel"
   }
 }
