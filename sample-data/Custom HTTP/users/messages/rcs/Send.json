@@ -18,6 +18,7 @@
     "message_extras" : "message_extras",
     "message_variation_id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
     "message_variation_name" : "message_variation_name",
+    "rcs_content_type" : "carousel",
     "send_id" : "send_id",
     "subscription_group_id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
     "to_phone_number" : "+1234567890"

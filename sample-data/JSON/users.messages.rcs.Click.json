@@ -77,5 +77,14 @@
   },
   "ip_address" : {
     "string" : "ip_address"
+  },
+  "rcs_content_type" : {
+    "string" : "carousel"
+  },
+  "card_index" : {
+    "int" : 1
+  },
+  "button_index" : {
+    "int" : 0
   }
 }

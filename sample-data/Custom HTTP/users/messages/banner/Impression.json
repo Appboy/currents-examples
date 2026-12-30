@@ -21,6 +21,8 @@
     "device_model" : "device_model",
     "is_control" : true,
     "is_unique" : true,
+    "locale_key" : "en-us",
+    "message_extras" : "message_extras",
     "message_variation_id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
     "message_variation_name" : "message_variation_name",
     "os_version" : "17.6.1",

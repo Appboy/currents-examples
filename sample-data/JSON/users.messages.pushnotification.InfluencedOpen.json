@@ -1,0 +1,71 @@
+{
+  "id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+  "user_id" : "639a35d192b0df004d06514c",
+  "external_user_id" : {
+    "string" : "external_user_id"
+  },
+  "time" : 2033802504,
+  "app_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "dispatch_id" : {
+    "string" : "639a35d192b0df004d06514c"
+  },
+  "send_id" : {
+    "string" : "send_id"
+  },
+  "message_variation_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "canvas_variation_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "canvas_step_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "canvas_step_message_variation_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "timezone" : {
+    "string" : "America/New_York"
+  },
+  "device_id" : {
+    "string" : "device_id"
+  },
+  "platform" : {
+    "string" : "android"
+  },
+  "os_version" : {
+    "string" : "17.6.1"
+  },
+  "device_model" : {
+    "string" : "device_model"
+  },
+  "campaign_name" : {
+    "string" : "campaign_name"
+  },
+  "message_variation_name" : {
+    "string" : "message_variation_name"
+  },
+  "canvas_name" : {
+    "string" : "canvas_name"
+  },
+  "canvas_variation_name" : {
+    "string" : "canvas_variation_name"
+  },
+  "canvas_step_name" : {
+    "string" : "canvas_step_name"
+  },
+  "app_group_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "campaign_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "canvas_id" : {
+    "string" : "f47ac10b-58cc-4372-a567-0e02b2c3d479"
+  },
+  "received_time" : {
+    "int" : 2033802504
+  }
+}

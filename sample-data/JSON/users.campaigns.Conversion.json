@@ -35,5 +35,8 @@
   },
   "attribution_types" : {
     "string" : "[\"email_open\"]"
+  },
+  "received_time" : {
+    "int" : 2033802504
   }
 }

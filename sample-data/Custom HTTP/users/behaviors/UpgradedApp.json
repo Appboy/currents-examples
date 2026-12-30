@@ -1,0 +1,20 @@
+{
+  "event_type" : "users.behaviors.UpgradedApp",
+  "id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+  "properties" : {
+    "app_group_id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "app_id" : "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+    "device_model" : "device_model",
+    "new_app_version" : "new_app_version",
+    "old_app_version" : "old_app_version",
+    "os_version" : "17.6.1",
+    "platform" : "android",
+    "sdk_version" : "sdk_version"
+  },
+  "time" : 2033802504,
+  "user" : {
+    "device_id" : "device_id",
+    "external_user_id" : "external_user_id",
+    "user_id" : "639a35d192b0df004d06514c"
+  }
+}

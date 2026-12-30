@@ -97,5 +97,11 @@
   },
   "is_control" : {
     "boolean" : true
+  },
+  "locale_key" : {
+    "string" : "en-us"
+  },
+  "message_extras" : {
+    "string" : "message_extras"
   }
 }
